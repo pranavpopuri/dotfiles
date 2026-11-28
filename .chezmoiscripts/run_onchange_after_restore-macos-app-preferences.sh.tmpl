@@ -1,0 +1,44 @@
+{{ if eq .chezmoi.os "darwin" -}}
+#!/bin/bash
+set -euo pipefail
+
+# Write selected app preferences without replacing the preference domains.
+
+/usr/bin/defaults write com.clipy-app.Clipy mainKeyCombo -data 7b226b6579223a2276222c226d6f64696669657273223a3736382c22646f75626c65644d6f64696669657273223a66616c73657d
+/usr/bin/defaults write com.clipy-app.Clipy historyKeyCombo -data 7b226b6579223a2276222c22646f75626c65644d6f64696669657273223a66616c73652c226d6f64696669657273223a343335327d
+/usr/bin/defaults write com.clipy-app.Clipy snippetKeyCombo -data 7b226d6f64696669657273223a3736382c226b6579223a2262222c22646f75626c65644d6f64696669657273223a66616c73657d
+/usr/bin/defaults write com.clipy-app.Clipy settingsKeyCombo -data 7b226d6f64696669657273223a363931322c226b6579223a2276222c22646f75626c65644d6f64696669657273223a66616c73657d
+/usr/bin/defaults write com.clipy-app.Clipy clearHistoryKeyCombo -data 6e756c6c
+/usr/bin/defaults write com.clipy-app.Clipy clearsHistoryOnQuit -bool false
+/usr/bin/defaults write com.clipy-app.Clipy clearsHistoryPeriodically -bool false
+/usr/bin/defaults write com.clipy-app.Clipy historyClearInterval -int 3600
+/usr/bin/defaults write com.clipy-app.Clipy ignoresUniversalClipboard -bool false
+/usr/bin/defaults write com.clipy-app.Clipy showsSnippetsAboveHistory -bool false
+/usr/bin/defaults write com.clipy-app.Clipy showToolTipOnMenuItem -bool true
+/usr/bin/defaults write com.clipy-app.Clipy showImageInTheMenu -bool true
+/usr/bin/defaults write com.clipy-app.Clipy thumbnailHeight -int 32
+/usr/bin/defaults write com.clipy-app.Clipy thumbnailWidth -int 100
+
+/usr/bin/defaults write com.crowdcafe.windowmagnet snapWindows -data 74727565
+/usr/bin/defaults write com.crowdcafe.windowmagnet restoreToOriginalSize -data 74727565
+/usr/bin/defaults write com.crowdcafe.windowmagnet pulseStatusItemButton -data 66616c7365
+/usr/bin/defaults write com.crowdcafe.windowmagnet pulseGreenButtonMenuItem -data 66616c7365
+
+/usr/bin/defaults write com.hegenberg.KeyboardCleanTool startAfterStart -bool true
+
+/usr/bin/defaults write dev.mqiu.DesktopRenamer isStatusBarHidden -bool false
+/usr/bin/defaults write dev.mqiu.DesktopRenamer kShowActiveLabels -bool false
+/usr/bin/defaults write dev.mqiu.DesktopRenamer kShowPreviewLabels -bool true
+/usr/bin/defaults write dev.mqiu.DesktopRenamer kShowOnDesktop -bool false
+/usr/bin/defaults write dev.mqiu.DesktopRenamer kActiveFontScale -float 1.0
+/usr/bin/defaults write dev.mqiu.DesktopRenamer kPreviewFontScale -float 1.0
+/usr/bin/defaults write dev.mqiu.DesktopRenamer kActivePaddingScale -float 1.0
+/usr/bin/defaults write dev.mqiu.DesktopRenamer kPreviewPaddingScale -float 1.0
+/usr/bin/defaults write dev.mqiu.DesktopRenamer kHideWhenSwitching -bool false
+
+/usr/bin/defaults write org.videolan.vlc DisplayTimeAsTimeRemaining -string YES
+/usr/bin/defaults write org.videolan.vlc language -string auto
+{{ else -}}
+#!/bin/sh
+exit 0
+{{ end -}}

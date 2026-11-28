@@ -1,5 +1,6 @@
 brew "chezmoi"
 brew "helix"
+brew "typst"
 brew "yazi"
 brew "fzf"
 brew "ripgrep"
@@ -15,6 +16,7 @@ brew "sc-im"
 brew "node"
 # Editor whose settings and extension list are managed by chezmoi
 cask "visual-studio-code"
+cask "ghostty"
 cask "font-fira-code-nerd-font"
 # Prompt engine behind ~/.config/starship.toml (referenced by .zshrc)
 brew "starship"

@@ -1,23 +1,20 @@
-# Installed macOS apps — inventory snapshot
-# Generated 2026-11-02. Manual/reference list (not auto-installed by chezmoi).
-# For apps available via Homebrew, prefer the Brewfile so they auto-reinstall.
+# Installed macOS apps
+# Snapshot from 2026-11-28. Reference only.
 
 ## /Applications
 Amphetamine
+Anki
 BetterDisplay
-calibre
 Cemu Metal
-Claude
 Clipy
 Cold Turkey Blocker
-CP210xVCPDriver
 Dark Reader for Safari
+DesktopRenamer
 Discord
 Docker
 Dolphin
 Dusk
 Focus for YouTube
-FreeCAD
 GeekTool
 Ghostty
 Google Chrome
@@ -29,44 +26,36 @@ MenuScores
 MountMate
 NVIDIA Nsight Compute
 NVIDIA Nsight Systems
-Original Prusa Drivers
 PrusaStatusBar
 QMK Toolbox
 R
 Raspberry Pi Imager
 RStudio
-Safari.app -> ../System/Cryptexes/App/System/Applications/Safari.app
+Safari
 SANDISK
 SaneSideButtons
 Sikarugir Creator
 SingleFile
 Slack
-SpeakLine
 Spotify
 SpotMenu
-Stats
 Steam
 Sublime Text
-TI-Nspire CX CAS Student Software
 TrackWeight
 uBlock Origin Lite
 UpNote
-Utilities
 UTM
 Vial
 Visual Studio Code
 VLC
-VSCodium
 WhatCable
 WhatsApp
 WiiUDownloader
 
-## ~/Applications (user-local, if any)
+## ~/Applications
 Autodesk Fusion
 Autodesk Fusion Service Utility
-Chrome Apps.localized
 Claude Code URL Handler
 ebook2audiobook
 Remove Autodesk Fusion
-Sikarugir
 zoom.us

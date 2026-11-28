@@ -22,3 +22,6 @@ cursor-style-blink = true
 # Background overridden to #1F1F1F (darker than the theme's #282828).
 theme = Gruvbox Material Dark
 background = 1f1f1f
+
+# Keep unfocused panes at full brightness.
+unfocused-split-opacity = 1

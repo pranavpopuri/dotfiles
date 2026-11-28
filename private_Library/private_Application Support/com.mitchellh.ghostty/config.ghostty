@@ -9,3 +9,5 @@ window-theme = ghostty
 theme = Gruvbox Material Dark
 
 font-thicken = true
+
+window-padding-y = 0

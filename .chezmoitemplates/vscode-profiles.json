@@ -2,13 +2,11 @@
   {
     "name": "Default",
     "location": null,
-    "extensions": [
-      "rivermatsumoto.gruvbox-material-neovim"
-    ]
+    "extensions": []
   },
   {
-    "name": "Dev",
     "location": "-4a6f74ca",
+    "name": "Dev",
     "useDefaultFlags": {},
     "extensions": [
       "cs128.cs128-clang-tidy",
@@ -41,11 +39,10 @@
       "ms-vscode.remote-explorer",
       "ms-vscode.remote-server",
       "ms-vsliveshare.vsliveshare",
-      "navernoedenis.gruvbox-material-theme",
       "njpwerner.autodocstring",
       "nvidia.nsight-vscode-edition",
-      "rivermatsumoto.gruvbox-material-neovim",
       "rust-lang.rust-analyzer",
+      "sainnhe.gruvbox-material",
       "streetsidesoftware.code-spell-checker",
       "twxs.cmake",
       "xaver.clang-format",
@@ -53,17 +50,12 @@
     ]
   },
   {
-    "name": "LaTeX",
-    "location": "4cb85cd0",
+    "location": "-6759474",
+    "name": "Typst",
     "extensions": [
-      "draivin.hscopes",
-      "draivin.hsnips",
-      "james-yu.latex-workshop",
-      "jasew.vscode-helix-emulation",
-      "local-math-workflow.math-source-preview",
-      "rivermatsumoto.gruvbox-material-neovim",
-      "streetsidesoftware.code-spell-checker",
-      "yzhang.markdown-all-in-one"
+      "calebfiggers.typst-companion",
+      "myriad-dreamin.tinymist",
+      "sainnhe.gruvbox-material"
     ]
   }
 ]

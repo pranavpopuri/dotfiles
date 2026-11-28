@@ -72,6 +72,7 @@ brew "libtool"
 brew "graphviz"
 # Post-modern modal text editor
 brew "helix"
+brew "typst"
 # Improved top (interactive process viewer)
 brew "htop"
 # Lazier way to manage everything docker
@@ -199,6 +200,7 @@ cask "trackweight"
 cask "utm"
 # Open-source telemetry-free VS Code distribution
 cask "visual-studio-code"
+cask "ghostty"
 # Menu bar app for USB-C cable diagnostics
 cask "darrylmorley/whatcable/whatcable", trusted: true
 vscode "anthropic.claude-code"

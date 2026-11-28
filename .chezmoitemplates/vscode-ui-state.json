@@ -3,245 +3,11 @@
     "name": "Default",
     "location": null,
     "state": {
-      "workbench.view.extensions.state.hidden": [
-        {
-          "id": "workbench.views.extensions.installed.empty",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.installed",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.workspaceRecommendations",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.popular",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.otherRecommendations",
-          "isHidden": false
-        },
-        {
-          "id": "extensions.recommendedList",
-          "isHidden": true
-        },
-        {
-          "id": "workbench.views.extensions.enabled",
-          "isHidden": true
-        },
-        {
-          "id": "workbench.views.extensions.disabled",
-          "isHidden": true
-        },
-        {
-          "id": "workbench.views.extensions.marketplace",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.searchInstalled",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.searchEnabled",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.searchDisabled",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.searchOutdated",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.searchBuiltin",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.searchWorkspaceUnsupported",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.builtinFeatureExtensions",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.builtinThemeExtensions",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.builtinProgrammingLanguageExtensions",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.untrustedUnsupportedExtensions",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.untrustedPartiallySupportedExtensions",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.virtualUnsupportedExtensions",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.virtualPartiallySupportedExtensions",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.deprecatedExtensions",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.searchRecentlyUpdated",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.remote.installed",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.web.installed",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.mcp.installed",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.mcp.default.marketplace",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.mcp.marketplace",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.marketplaceAccess",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.mcp.default.welcomeView",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.mcp.welcomeView",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.extensions.local.installed",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.agentPlugins.installed",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.agentPlugins.default.marketplace",
-          "isHidden": true
-        },
-        {
-          "id": "workbench.views.extensions.restartRequired",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.agentPlugins.marketplace",
-          "isHidden": false
-        }
-      ],
-      "workbench.view.sync.state.hidden": [
-        {
-          "id": "workbench.views.sync.merges",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.sync.remoteActivity",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.sync.machines",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.views.sync.localActivity",
-          "isHidden": true
-        },
-        {
-          "id": "workbench.views.sync.troubleshoot",
-          "isHidden": true
-        }
-      ],
       "menu.hiddenCommands": {
         "ViewTitle": [
           "outline.collapse"
         ]
       },
-      "workbench.scm.views.state.hidden": [
-        {
-          "id": "workbench.scm.repositories",
-          "isHidden": true
-        },
-        {
-          "id": "workbench.scm",
-          "isHidden": false
-        },
-        {
-          "id": "gitlens.views.commits",
-          "isHidden": false
-        },
-        {
-          "id": "gitlens.views.repositories",
-          "isHidden": true
-        },
-        {
-          "id": "gitlens.views.fileHistory",
-          "isHidden": false
-        },
-        {
-          "id": "gitlens.views.lineHistory",
-          "isHidden": true
-        },
-        {
-          "id": "gitlens.views.branches",
-          "isHidden": false
-        },
-        {
-          "id": "gitlens.views.remotes",
-          "isHidden": false
-        },
-        {
-          "id": "gitlens.views.stashes",
-          "isHidden": false
-        },
-        {
-          "id": "gitlens.views.tags",
-          "isHidden": false
-        },
-        {
-          "id": "gitlens.views.contributors",
-          "isHidden": true
-        },
-        {
-          "id": "gitlens.views.searchAndCompare",
-          "isHidden": false
-        },
-        {
-          "id": "gitlens.views.worktrees",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.scm.sync",
-          "isHidden": false
-        },
-        {
-          "id": "workbench.scm.history",
-          "isHidden": false
-        }
-      ],
       "workbench.explorer.views.state.hidden": [
         {
           "id": "outline",
@@ -284,23 +50,11 @@
           "isHidden": false
         },
         {
-          "id": "latex-workshop-commands",
-          "isHidden": false
-        },
-        {
           "id": "mermaidChart",
           "isHidden": false
         },
         {
-          "id": "latex-workshop-structure",
-          "isHidden": false
-        },
-        {
           "id": "mermaidWebview",
-          "isHidden": false
-        },
-        {
-          "id": "latex-workshop-snippet-view",
           "isHidden": false
         },
         {
@@ -472,10 +226,6 @@
           "isHidden": false
         },
         {
-          "id": "latex-workshop-math-symbols",
-          "isHidden": false
-        },
-        {
           "id": "backgroundTasks",
           "isHidden": false
         },
@@ -507,13 +257,7 @@
           "id": "claudeVSCodeSessionsList",
           "isHidden": false
         }
-      ]
-    }
-  },
-  {
-    "name": "Dev",
-    "location": "-4a6f74ca",
-    "state": {
+      ],
       "workbench.scm.views.state.hidden": [
         {
           "id": "workbench.scm.repositories",
@@ -524,12 +268,20 @@
           "isHidden": false
         },
         {
+          "id": "gitlens.views.commits",
+          "isHidden": false
+        },
+        {
           "id": "gitlens.views.repositories",
           "isHidden": true
         },
         {
-          "id": "gitlens.views.commits",
+          "id": "gitlens.views.fileHistory",
           "isHidden": false
+        },
+        {
+          "id": "gitlens.views.lineHistory",
+          "isHidden": true
         },
         {
           "id": "gitlens.views.branches",
@@ -548,11 +300,19 @@
           "isHidden": false
         },
         {
+          "id": "gitlens.views.contributors",
+          "isHidden": true
+        },
+        {
+          "id": "gitlens.views.searchAndCompare",
+          "isHidden": false
+        },
+        {
           "id": "gitlens.views.worktrees",
           "isHidden": false
         },
         {
-          "id": "gitlens.views.contributors",
+          "id": "workbench.scm.sync",
           "isHidden": false
         },
         {
@@ -560,9 +320,159 @@
           "isHidden": false
         }
       ],
+      "workbench.view.extensions.state.hidden": [
+        {
+          "id": "workbench.views.extensions.installed.empty",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.installed",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.workspaceRecommendations",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.popular",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.otherRecommendations",
+          "isHidden": false
+        },
+        {
+          "id": "extensions.recommendedList",
+          "isHidden": true
+        },
+        {
+          "id": "workbench.views.extensions.enabled",
+          "isHidden": true
+        },
+        {
+          "id": "workbench.views.extensions.disabled",
+          "isHidden": true
+        },
+        {
+          "id": "workbench.views.extensions.marketplace",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.searchInstalled",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.searchEnabled",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.searchDisabled",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.searchOutdated",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.searchBuiltin",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.searchWorkspaceUnsupported",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.builtinFeatureExtensions",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.builtinThemeExtensions",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.builtinProgrammingLanguageExtensions",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.untrustedUnsupportedExtensions",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.untrustedPartiallySupportedExtensions",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.virtualUnsupportedExtensions",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.virtualPartiallySupportedExtensions",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.deprecatedExtensions",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.searchRecentlyUpdated",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.remote.installed",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.web.installed",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.mcp.installed",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.mcp.default.marketplace",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.mcp.marketplace",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.marketplaceAccess",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.mcp.default.welcomeView",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.mcp.welcomeView",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.extensions.local.installed",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.agentPlugins.installed",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.agentPlugins.default.marketplace",
+          "isHidden": true
+        },
+        {
+          "id": "workbench.views.extensions.restartRequired",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.agentPlugins.marketplace",
+          "isHidden": false
+        }
+      ],
       "workbench.view.sync.state.hidden": [
         {
-          "id": "workbench.views.sync.conflicts",
+          "id": "workbench.views.sync.merges",
           "isHidden": false
         },
         {
@@ -580,12 +490,21 @@
         {
           "id": "workbench.views.sync.troubleshoot",
           "isHidden": true
-        },
-        {
-          "id": "workbench.views.sync.externalActivity",
-          "isHidden": false
         }
-      ],
+      ]
+    }
+  },
+  {
+    "name": "Dev",
+    "location": "-4a6f74ca",
+    "state": {
+      "menu.hiddenCommands": {
+        "ViewTitle": [
+          "openEditors.newUntitledFile",
+          "workbench.action.files.saveAll",
+          "openEditors.closeAll"
+        ]
+      },
       "workbench.explorer.views.state.hidden": [
         {
           "id": "workbench.explorer.openEditorsView",
@@ -721,31 +640,38 @@
         },
         {
           "id": "workbench.scm.repositories",
-          "isHidden": false
+          "isHidden": false,
+          "order": 2
         },
         {
           "id": "workbench.scm",
-          "isHidden": false
+          "isHidden": false,
+          "order": 3
         },
         {
           "id": "workbench.view.search",
-          "isHidden": false
+          "isHidden": false,
+          "order": 11
         },
         {
           "id": "gitlens.views.home",
-          "isHidden": false
+          "isHidden": false,
+          "order": 2
         },
         {
           "id": "gitlens.views.drafts",
-          "isHidden": false
+          "isHidden": false,
+          "order": 5
         },
         {
           "id": "gitlens.views.workspaces",
-          "isHidden": false
+          "isHidden": false,
+          "order": 3
         },
         {
           "id": "gitlens.views.account",
-          "isHidden": false
+          "isHidden": false,
+          "order": 4
         },
         {
           "id": "gitlens.views.graph",
@@ -868,18 +794,6 @@
           "isHidden": true
         },
         {
-          "id": "latex-workshop-commands",
-          "isHidden": false
-        },
-        {
-          "id": "latex-workshop-structure",
-          "isHidden": false
-        },
-        {
-          "id": "latex-workshop-snippet-view",
-          "isHidden": false
-        },
-        {
           "id": "preview_mermaidChart",
           "isHidden": false
         },
@@ -961,6 +875,52 @@
         },
         {
           "id": "todo-tree-view",
+          "isHidden": false
+        }
+      ],
+      "workbench.scm.views.state.hidden": [
+        {
+          "id": "workbench.scm.repositories",
+          "isHidden": true
+        },
+        {
+          "id": "workbench.scm",
+          "isHidden": false
+        },
+        {
+          "id": "gitlens.views.repositories",
+          "isHidden": true
+        },
+        {
+          "id": "gitlens.views.commits",
+          "isHidden": false
+        },
+        {
+          "id": "gitlens.views.branches",
+          "isHidden": false
+        },
+        {
+          "id": "gitlens.views.remotes",
+          "isHidden": false
+        },
+        {
+          "id": "gitlens.views.stashes",
+          "isHidden": false
+        },
+        {
+          "id": "gitlens.views.tags",
+          "isHidden": false
+        },
+        {
+          "id": "gitlens.views.worktrees",
+          "isHidden": false
+        },
+        {
+          "id": "gitlens.views.contributors",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.scm.history",
           "isHidden": false
         }
       ],
@@ -1110,19 +1070,43 @@
           "isHidden": false
         }
       ],
-      "menu.hiddenCommands": {
-        "ViewTitle": [
-          "openEditors.newUntitledFile",
-          "workbench.action.files.saveAll",
-          "openEditors.closeAll"
-        ]
-      }
+      "workbench.view.sync.state.hidden": [
+        {
+          "id": "workbench.views.sync.conflicts",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.sync.remoteActivity",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.sync.machines",
+          "isHidden": false
+        },
+        {
+          "id": "workbench.views.sync.localActivity",
+          "isHidden": true
+        },
+        {
+          "id": "workbench.views.sync.troubleshoot",
+          "isHidden": true
+        },
+        {
+          "id": "workbench.views.sync.externalActivity",
+          "isHidden": false
+        }
+      ]
     }
   },
   {
-    "name": "LaTeX",
-    "location": "4cb85cd0",
+    "name": "Typst",
+    "location": "-6759474",
     "state": {
+      "menu.hiddenCommands": {
+        "ViewTitle": [
+          "outline.collapse"
+        ]
+      },
       "workbench.explorer.views.state.hidden": [
         {
           "id": "outline",
@@ -1138,7 +1122,7 @@
         },
         {
           "id": "workbench.explorer.emptyView",
-          "isHidden": true
+          "isHidden": false
         },
         {
           "id": "npm",
@@ -1165,23 +1149,11 @@
           "isHidden": false
         },
         {
-          "id": "latex-workshop-commands",
-          "isHidden": false
-        },
-        {
           "id": "mermaidChart",
           "isHidden": false
         },
         {
-          "id": "latex-workshop-structure",
-          "isHidden": false
-        },
-        {
           "id": "mermaidWebview",
-          "isHidden": false
-        },
-        {
-          "id": "latex-workshop-snippet-view",
           "isHidden": false
         },
         {
@@ -1353,10 +1325,6 @@
           "isHidden": false
         },
         {
-          "id": "latex-workshop-math-symbols",
-          "isHidden": false
-        },
-        {
           "id": "backgroundTasks",
           "isHidden": false
         },
@@ -1448,6 +1416,36 @@
         },
         {
           "id": "workbench.scm.history",
+          "isHidden": false
+        }
+      ],
+      "workbench.view.extension.tinymist-activitybar.state.hidden": [
+        {
+          "id": "tinymist.side-symbol-view",
+          "isHidden": false
+        },
+        {
+          "id": "tinymist.dev-kit",
+          "isHidden": false
+        },
+        {
+          "id": "tinymist.tool-view",
+          "isHidden": false
+        },
+        {
+          "id": "tinymist.package-view",
+          "isHidden": false
+        },
+        {
+          "id": "tinymist.preview.content-preview",
+          "isHidden": false
+        },
+        {
+          "id": "tinymist.label-view",
+          "isHidden": false
+        },
+        {
+          "id": "tinymist.preview.outline",
           "isHidden": false
         }
       ],
@@ -1622,12 +1620,7 @@
           "id": "workbench.views.sync.troubleshoot",
           "isHidden": true
         }
-      ],
-      "menu.hiddenCommands": {
-        "ViewTitle": [
-          "outline.collapse"
-        ]
-      }
+      ]
     }
   }
 ]

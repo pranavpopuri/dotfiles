@@ -46,9 +46,6 @@ for profile in profiles:
     for extension in profile['extensions']:
         if extension in installed:
             continue
-        if extension == 'local-math-workflow.math-source-preview':
-            # The LaTeX bootstrap builds and installs this local VSIX.
-            continue
         subprocess.run([code, *args, '--install-extension', extension], check=True)
 PYTHON
 {{ else -}}

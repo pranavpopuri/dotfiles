@@ -3,26 +3,12 @@ install*
 macos.sh
 Applications.txt
 
-# The LaTeX toolkit currently has a macOS installer; keep Linux configuration unchanged.
+# macOS app settings use this platform’s application support directories.
 {{ if ne .chezmoi.os "darwin" }}
 Library/Application Support/Code
 Library/Application Support/Code/**
-.local/share/latex-workflow
-.local/share/latex-workflow/**
-.local/bin/latex-workflow
-bin/latex-workflow
+Library/Application Support/Sublime Text
+Library/Application Support/Sublime Text/**
+Library/Application Support/com.mitchellh.ghostty
+Library/Application Support/com.mitchellh.ghostty/**
 {{ end }}
-
-# Runtime files are rebuilt per device and must never enter source state.
-.local/share/latex-workflow/.venv
-.local/share/latex-workflow/.venv/**
-.local/share/latex-workflow/texmf
-.local/share/latex-workflow/texmf/**
-.local/share/latex-workflow/extensions
-.local/share/latex-workflow/extensions/**
-.local/share/latex-workflow/cache
-.local/share/latex-workflow/cache/**
-.local/share/latex-workflow/**/__pycache__
-.local/share/latex-workflow/**/__pycache__/**
-.local/state/latex-workflow
-.local/state/latex-workflow/**
